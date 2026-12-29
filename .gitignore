@@ -1,0 +1,15 @@
+# Rust build artifacts
+/target/
+
+# Packaged .app and .dmg outputs (upload these to GitHub Releases instead)
+/dist/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
